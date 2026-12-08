@@ -30,4 +30,3 @@ test('4. ไฟล์หน้าเว็บ index.html, app.js และ Docke
   assert.equal(fs.existsSync('./app.js'), true);
   assert.equal(fs.existsSync('./Dockerfile'), true);
 });
-
